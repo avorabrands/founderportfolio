@@ -7,10 +7,10 @@
   /* ---------- Projects (verified data only) ---------- */
   const projects = [
     {
-      id: 'foodify', f: ['hack'], kind: 'Hackathon · App design', year: '', title: 'Foodify',
-      img: 'assets/work/foodify-thumb.webp', tags: ['Hackathon', 'App'], award: '2nd prize',
-      line: 'A food app design that won 2nd prize at a hackathon.',
-      tagline: 'A food app design that won 2nd prize at a hackathon.',
+      id: 'foodify', f: ['hack'], kind: 'UI design event · App design', year: '', title: 'Foodify',
+      img: 'assets/work/foodify-thumb.webp', tags: ['UI design', 'App'], award: '2nd prize',
+      line: 'A food app design that won 2nd prize in UI design at a college-level association event.',
+      tagline: 'A food app design that won 2nd prize in UI design at a college-level association event.',
       imgs: ['assets/work/foodify-mockup.webp']
     },
     {
