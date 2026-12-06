@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Service Finder · Case study · Reddy Pavan</title>
+<meta name="description" content="Local Service Finder: a self-initiated web product for booking verified home-service professionals, with its brand identity. A case study by Reddy Pavan.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.scheme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body class="cs">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rp" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="18" class="mk-bg"/>
+      <g fill="none" class="mk-fg" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 36V25C13 20.6 16.2 18 20.4 18H33.5a9 9 0 0 1 0 18h-6"/>
+        <path d="M27.5 18v28"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a href="index.html" class="logo" aria-label="Reddy Pavan, home"><svg class="logo-mark"><use href="#rp"/></svg><span class="logo-word">Reddy Pavan</span></a>
+  <nav class="pillnav" aria-label="Site">
+    <a href="index.html" class="home" aria-label="Home"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a>
+    <a href="index.html#journey">Journey</a>
+    <a href="index.html#work" class="active">Work</a>
+    <a href="index.html#avora">Avora</a>
+    <a href="index.html#contact">Contact</a>
+    <button class="nav-theme" data-theme-toggle aria-label="Switch colour theme">
+      <svg class="i-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </nav>
+  <button class="theme-toggle" data-theme-toggle role="switch" aria-checked="false" aria-label="Dark mode">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <span class="tt-track"><span class="tt-knob"></span></span>
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+
+<main>
+
+<section class="cs-hero">
+  <div class="wrap">
+    <a class="cs-back" href="index.html#work">← All work</a>
+    <p class="label">Case study · Self-initiated · 2025</p>
+    <h1 class="cs-title">Local Service Finder</h1>
+    <p class="cs-tag">Trusted local help such as electricians, plumbers and repairs, <em class="serif">booked in minutes.</em></p>
+    <dl class="cs-facts"><div><dt>Role</dt><dd>Solo designer: UX research, UX/UI, interaction and brand design</dd></div><div><dt>Timeline</dt><dd>12-week sprint · Oct–Dec 2025</dd></div><div><dt>Platform</dt><dd>Responsive web</dd></div><div><dt>Tools</dt><dd>Figma, FigJam, Notion, Google Forms, Canva, ChatGPT</dd></div></dl>
+  </div>
+  <figure class="cs-cover wrap"><img src="assets/lsf/cover.webp" alt="Local Service Finder website on a laptop, showing a search for trusted local services"></figure>
+</section>
+
+<nav class="cs-toc" aria-label="Case study sections">
+  <div class="wrap scroll">
+    <a href="#context">Context</a><a href="#problem">Problem</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#ideation">Ideation</a><a href="#ia-flows">IA &amp; flows</a><a href="#ui">High-fidelity UI</a><a href="#brand">Brand system</a><a href="#learnings">Learnings</a>
+  </div>
+</nav>
+
+<article class="cs-body">
+
+  <section id="context" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Context</h2>
+      <div class="cs-text"><p>When something breaks at home, people usually call whoever a neighbour recommends and hope that person turns up, does good work and charges fairly. Unreliable providers add stress, waste time and leave people open to being overcharged.</p><p>I designed Local Service Finder as a self-initiated project during my Besant Technologies apprenticeship. It's a platform for searching, booking and rating verified professionals such as electricians, plumbers, carpenters and AC technicians.</p><h3>What I owned</h3><ul class="ticks"><li>Ran user interviews and a short survey</li><li>Built the empathy map, persona, competitive analysis, SWOT and before/after journey maps</li><li>Explored layouts with Crazy 8s and paper wireframes</li><li>Designed the information architecture, user flows and high-fidelity web pages</li><li>Extended the product into a brand identity for office and field staff</li></ul></div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/lsf/timeline.webp" alt="Twelve-week timeline from user research to presentation" loading="lazy"><figcaption>The 12-week sprint, from user research to presentation.</figcaption></figure>
+  </section>
+
+  <section id="problem" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Problem</h2>
+      <div class="cs-text"><h3>What users needed</h3><div class="cards"><div><b>Easy discovery</b><p>A simple way to find nearby professionals without confusion.</p></div><div><b>Verified people</b><p>Trustworthy technicians, for safety, reliability and consistent quality.</p></div><div><b>Clear prices</b><p>Cost estimates before booking, with no hidden charges.</p></div><div><b>On-time service</b><p>Urgent home issues solved quickly and without delays.</p></div></div><blockquote class="goal"><small>Design goal</small>A simple, transparent platform for finding and booking trusted local professionals: verified profiles and a booking flow that saves time.</blockquote></div>
+    </div>
+  </section>
+
+  <section id="research" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Research</h2>
+      <div class="cs-text"><p>I held short interviews over Zoom with potential users to understand their pain points, what they expect, and what they do when they need a service urgently. A short survey followed to check the patterns.</p><p>I combined the findings into an empathy map and a persona: Rajesh, an IT professional in Bengaluru.</p></div>
+    </div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/empathy-map.webp" alt="Empathy map with Says, Thinks, Does and Feels for someone looking for a technician" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/persona.webp" alt="Persona card for Rajesh, a professional in Bengaluru, with goals, pain points and needs" loading="lazy"></figure></div>
+    <div class="wrap cs-grid"><span></span><div class="cs-text"><h3>Competitive analysis &amp; SWOT</h3><p>I compared UrbanClap, JustDial, Sulekha and Housejoy on verification, pricing transparency, booking type, response time, emergency booking and language support. The gaps were consistent: estimates rather than prices, and patchy verification. That shaped the main design choices.</p></div></div>
+    <figure class="cs-fig wide"><img src="assets/lsf/competitive.webp" alt="Comparison table of UrbanClap, JustDial, Sulekha, Housejoy and Local Service Finder" loading="lazy"></figure>
+    <figure class="cs-fig text"><img src="assets/lsf/swot.webp" alt="SWOT analysis for Local Service Finder" loading="lazy"></figure>
+  </section>
+
+  <section id="journey" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Journey</h2>
+      <div class="cs-text"><p>I mapped the experience before and after the product, from asking around, calling and waiting to searching, comparing verified profiles, booking and tracking. This showed exactly which anxious moments the design had to remove.</p></div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/lsf/journey.webp" alt="Two journey maps comparing the experience before and after Local Service Finder" loading="lazy"></figure>
+  </section>
+
+  <section id="ideation" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Ideation</h2>
+      <div class="cs-text"><p>I used the Crazy 8s method to sketch eight different landing-page ideas in eight minutes, then refined the strongest one with paper wireframes before moving to Figma.</p></div>
+    </div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/crazy-8s.webp" alt="Crazy 8s sketch sheet with eight landing page ideas" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/paper-wireframes.webp" alt="Hand-drawn paper wireframes of key pages" loading="lazy"></figure></div>
+  </section>
+
+  <section id="ia-flows" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">IA &amp; flows</h2>
+      <div class="cs-text"><p>The sitemap groups everything under six top-level areas: Home, Services, Bookings, About, Contact and My Profile. The main user flow goes from login through search, service selection, booking and payment to confirmation, and supports paying before or after the service.</p></div>
+    </div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/ia.webp" alt="Information architecture tree for the website" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/flow.webp" alt="User flow from login to booking confirmation, including both payment paths" loading="lazy"></figure></div>
+  </section>
+
+  <section id="ui" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">High-fidelity UI</h2>
+      <div class="cs-text"><p>I set the visual system in Poppins with a confident blue (#2D4AF0) and deep navy (#1A1F56). Provider profiles put trust signals first: verification, ratings and reviews. The booking-to-payment flow stays short and clear.</p></div>
+    </div>
+    <figure class="cs-fig text"><img src="assets/lsf/style.webp" alt="Typography (Poppins) and colour palette: blue #2D4AF0 and navy #1A1F56" loading="lazy"></figure>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/web-1.webp" alt="Home page: Find trusted local services, book with ease" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/web-2.webp" alt="Appliance repair category page" loading="lazy"></figure></div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/web-3.webp" alt="Secure payment page with payment options and summary" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/web-4.webp" alt="Booking confirmed page" loading="lazy"></figure></div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/web-5.webp" alt="My bookings page" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/web-6.webp" alt="Account settings page" loading="lazy"></figure></div>
+    <figure class="cs-fig wide raised"><img src="assets/lsf/hifi-1.webp" alt="High-fidelity pages: create account, login, and home before and after login" loading="lazy"></figure>
+    <figure class="cs-fig wide raised"><img src="assets/lsf/hifi-3.webp" alt="High-fidelity pages: contact, user profile, bookings and renovation services" loading="lazy"></figure>
+  </section>
+
+  <section id="brand" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Brand system</h2>
+      <div class="cs-text"><p>A service brand is seen at people's front doors as well as on screens, so I took the identity beyond the interface: a lightning-bolt mark, then business cards, letterhead, ID cards, branded toolboxes and staff uniforms. The goal was to keep the same sense of trust from the website to the technician at the door.</p></div>
+    </div>
+    <div class="cs-pair wrap three"><figure class="cs-fig"><img src="assets/lsf/brand-1.webp" alt="Local Service Finder logo on a display plinth" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/brand-2.webp" alt="Business cards" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/brand-3.webp" alt="Letterhead, envelope and notebook" loading="lazy"></figure></div>
+    <div class="cs-pair wrap"><figure class="cs-fig"><img src="assets/lsf/brand-5.webp" alt="Branded toolbox" loading="lazy"></figure><figure class="cs-fig"><img src="assets/lsf/brand-6.webp" alt="Navy staff polo shirts with the logo" loading="lazy"></figure></div>
+  </section>
+
+  <section id="learnings" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Learnings</h2>
+      <div class="cs-text"><ul class="ticks"><li>Keeping spacing consistent across every screen made the whole product feel more structured.</li><li>Date pickers and calendar components need extra care to feel simple.</li><li>Gradients work when they point to what matters, and make the UI heavy when they don't.</li><li>A consistent visual system is what keeps a multi-page product aligned.</li></ul><a class="btn outline cs-behance" href="https://www.behance.net/gallery/239951589/Local-Service-Finder" target="_blank" rel="noopener">Full boards on Behance <span>↗</span></a></div>
+    </div>
+  </section>
+
+  <nav class="cs-next wrap" aria-label="More work">
+    <a href="index.html#work" class="cs-nx-back">← All work</a>
+    <a href="vtiara-website.html" class="cs-nx">
+      <small>Next project</small>
+      <b>VTIARA Hair &amp; Skin Clinic</b>
+      <span>From a treatment search to a booked consultation. →</span>
+    </a>
+  </nav>
+
+</article>
+</main>
+
+<footer class="foot cs-foot">
+  <div class="wrap foot-base"><span>© 2026 Reddy Pavan M. All rights reserved.</span><a href="#" class="to-top">Back to top <span>↑</span></a></div>
+</footer>
+
+<script>
+{
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
+  const sync = () => { const d = document.documentElement.dataset.scheme === 'dark'; toggles.forEach(t => t.setAttribute('aria-checked', d)); };
+  sync();
+  toggles.forEach(t => t.addEventListener('click', () => {
+    const n = document.documentElement.dataset.scheme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.scheme = n; sync();
+    try { localStorage.setItem('theme', n); } catch (e) {}
+  }));
+  /* highlight the section in view */
+  const links = [...document.querySelectorAll('.cs-toc a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('.cs-sec').forEach(s => io.observe(s));
+}
+</script>
+</body>
+</html>

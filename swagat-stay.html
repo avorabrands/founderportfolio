@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swagat Stay · Case study · Reddy Pavan</title>
+<meta name="description" content="Swagat Stay: a self-initiated stay-booking concept for iOS, Android and web, from research to high-fidelity UI. A case study by Reddy Pavan.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.scheme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body class="cs">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rp" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="18" class="mk-bg"/>
+      <g fill="none" class="mk-fg" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 36V25C13 20.6 16.2 18 20.4 18H33.5a9 9 0 0 1 0 18h-6"/>
+        <path d="M27.5 18v28"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a href="index.html" class="logo" aria-label="Reddy Pavan, home"><svg class="logo-mark"><use href="#rp"/></svg><span class="logo-word">Reddy Pavan</span></a>
+  <nav class="pillnav" aria-label="Site">
+    <a href="index.html" class="home" aria-label="Home"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a>
+    <a href="index.html#journey">Journey</a>
+    <a href="index.html#work" class="active">Work</a>
+    <a href="index.html#avora">Avora</a>
+    <a href="index.html#contact">Contact</a>
+    <button class="nav-theme" data-theme-toggle aria-label="Switch colour theme">
+      <svg class="i-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </nav>
+  <button class="theme-toggle" data-theme-toggle role="switch" aria-checked="false" aria-label="Dark mode">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <span class="tt-track"><span class="tt-knob"></span></span>
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+
+<main>
+
+<section class="cs-hero">
+  <div class="wrap">
+    <a class="cs-back" href="index.html#work">← All work</a>
+    <p class="label">Case study · Self-initiated · 2025</p>
+    <h1 class="cs-title">Swagat Stay</h1>
+    <p class="cs-tag">Finding a PG in a new city, with verified listings and the <em class="serif">full price up front.</em></p>
+    <dl class="cs-facts">
+      <div><dt>Role</dt><dd>Solo designer: UX research, UX/UI and interaction design</dd></div>
+      <div><dt>Timeline</dt><dd>12 weeks · 2025</dd></div>
+      <div><dt>Platforms</dt><dd>iOS, Android and web</dd></div>
+      <div><dt>Tools</dt><dd>Figma, FigJam, Google Forms, Google Sheets, Canva, ChatGPT</dd></div>
+    </dl>
+  </div>
+  <figure class="cs-cover wrap"><img src="assets/swagat/cover.webp" alt="Swagat Stay app screens on two phones showing stay search and booking confirmation"></figure>
+</section>
+
+<nav class="cs-toc" aria-label="Case study sections">
+  <div class="wrap scroll">
+    <a href="#context">Context</a><a href="#problem">Problem</a><a href="#research">Research</a><a href="#synthesis">Synthesis</a><a href="#journey-ia">Journey &amp; IA</a><a href="#wireframes">Wireframes</a><a href="#system">Design system</a><a href="#ui">High-fidelity UI</a><a href="#learnings">Learnings</a>
+  </div>
+</nav>
+
+<article class="cs-body">
+
+  <section id="context" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Context</h2>
+      <div class="cs-text">
+        <p>Students, working professionals and budget travellers moving to a new Indian city often have to find a PG, hostel or co-living space within a few days. They usually rely on friends, scattered listings and site visits.</p>
+        <p>Swagat Stay is a self-initiated concept that I designed during my UI/UX apprenticeship at Besant Technologies. The goal was a stay-booking platform that makes discovery, comparison and booking feel trustworthy. I ran the whole process myself, from research to high-fidelity screens on three platforms.</p>
+        <h3>What I owned</h3>
+        <ul class="ticks">
+          <li>Planned and ran user interviews and a survey</li>
+          <li>Synthesised findings into an empathy map, persona and journey map</li>
+          <li>Defined the information architecture and user flows</li>
+          <li>Designed wireframes, a component set and high-fidelity UI for iOS, Android and web</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/timeline.webp" alt="Twelve-week project timeline split into a UX design phase and a UI design phase" loading="lazy"><figcaption>The 12-week plan: a UX design phase, then a UI design phase.</figcaption></figure>
+  </section>
+
+  <section id="problem" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Problem</h2>
+      <div class="cs-text">
+        <h3>Four problems kept coming up</h3>
+        <div class="cards">
+          <div><b>Lack of verified information</b><p>Users cannot trust the accuracy of listings, photos or reviews.</p></div>
+          <div><b>Poor pricing clarity</b><p>Hidden fees and unclear pricing structures lead to frustration.</p></div>
+          <div><b>Complicated booking flows</b><p>Multi-step processes with unnecessary friction cause drop-offs.</p></div>
+          <div><b>Trust and safety concerns</b><p>A lack of verification and safety features makes people hesitate.</p></div>
+        </div>
+        <blockquote class="goal"><small>Design goal</small>A transparent, trustworthy way to find PGs and hostels that reduces anxiety through verified listings and a simple booking flow.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Research</h2>
+      <div class="cs-text">
+        <h3>User interviews</h3>
+        <p>I interviewed students and working professionals who had recently moved cities. These were the main questions:</p>
+        <ol class="qs">
+          <li>What is the biggest difficulty you face when searching for accommodation in a new city?</li>
+          <li>How do you currently find PGs, shared rooms or short-term stays, and what frustrates you about this process?</li>
+          <li>What matters most when choosing a place: safety, budget, distance or reviews?</li>
+          <li>How important is flexibility in stay duration (daily, weekly, monthly), and why?</li>
+          <li>What would make you trust one accommodation app over the others?</li>
+        </ol>
+        <h3>Survey</h3>
+        <p>To check what the interviews suggested, I ran a Google Forms survey with students and professionals who move cities often. It covered their search habits, priorities and what makes them trust a listing.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide raised"><img src="assets/swagat/survey.webp" alt="Survey result charts: pie charts and bar charts of accommodation search behaviour and priorities" loading="lazy"></figure>
+    <div class="wrap cs-grid">
+      <span></span>
+      <div class="cs-text">
+        <h3>What I learned</h3>
+        <div class="cards three">
+          <div><b>Hidden fees break trust</b><p>Discovering extra charges at checkout was a main reason people abandoned a booking.</p></div>
+          <div><b>Price up front</b><p>People wanted the full monthly cost visible before they opened a listing.</p></div>
+          <div><b>Real photos and reviews</b><p>Genuine photos and verified reviews were the strongest trust signals.</p></div>
+          <div><b>Searching takes weeks</b><p>Finding a stay often stretched over several weeks of calls and visits.</p></div>
+          <div><b>Filters save time</b><p>Quick filters for budget, location and amenities were expected to cut search time the most.</p></div>
+          <div><b>Phone first</b><p>Almost all browsing happened on phones, so the core experience had to be mobile-first.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="synthesis" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Synthesis</h2>
+      <div class="cs-text">
+        <p>I captured what people say, think, do and feel in an empathy map, then turned it into a persona: Priya, a young professional in Bengaluru looking for a safe, affordable PG with flexible stay options and verified listings.</p>
+      </div>
+    </div>
+    <div class="cs-pair wrap">
+      <figure class="cs-fig"><img src="assets/swagat/empathy-map.webp" alt="Empathy map with Says, Thinks, Does and Feels quadrants" loading="lazy"></figure>
+      <figure class="cs-fig"><img src="assets/swagat/persona.webp" alt="Persona card for Priya M, a working professional in Bengaluru, with goals, pain points and needs" loading="lazy"></figure>
+    </div>
+    <div class="wrap cs-grid">
+      <span></span>
+      <div class="cs-text">
+        <h3>Competitive analysis</h3>
+        <p>I compared Airbnb, NestAway, Zolo and Stanza Living on verification, pricing transparency, booking flexibility, women-safety features, cancellation and language support. None of them combined strict verification, flexible duration and regional-language support, and that became the space Swagat Stay set out to fill.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/competitive.webp" alt="Feature comparison table of Airbnb, NestAway, Zolo, Stanza Living and Swagat Stay" loading="lazy"></figure>
+    <figure class="cs-fig text"><img src="assets/swagat/swot.webp" alt="SWOT analysis for Swagat Stay" loading="lazy"></figure>
+  </section>
+
+  <section id="journey-ia" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Journey &amp; IA</h2>
+      <div class="cs-text">
+        <p>The journey map follows a user from awareness to post-stay. It shows where they feel cautious, such as comparing listings and paying a deposit, and the design response for each stage.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/journey.webp" alt="Journey map across awareness, consideration, onboarding, search, booking, stay and post-stay" loading="lazy"></figure>
+    <div class="wrap cs-grid">
+      <span></span>
+      <div class="cs-text">
+        <p>The information architecture is built around four tabs (Home, Wishlist, Messages and Profile), arranged around what users told me matters most: location, budget, stay duration and safety.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/ia.webp" alt="Information architecture tree with Home, Wishlist, Messages and Profile branches" loading="lazy"></figure>
+  </section>
+
+  <section id="wireframes" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Wireframes</h2>
+      <div class="cs-text">
+        <p>Low-fidelity wireframes let me test layout, content hierarchy and the booking flow quickly, before committing to any visual design.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/lofi.webp" alt="Grid of low-fidelity mobile wireframes" loading="lazy"></figure>
+  </section>
+
+  <section id="system" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Design system</h2>
+      <div class="cs-text">
+        <p>I chose Inter for its readability on small screens and used a warm yellow-gold with black, so the brand felt welcoming rather than corporate. Reusable components (pricing rows, room options, payment methods) kept the three platforms consistent.</p>
+      </div>
+    </div>
+    <div class="cs-pair wrap">
+      <figure class="cs-fig"><img src="assets/swagat/typography.webp" alt="Typography and colour palette: the Inter typeface with yellow-gold and black" loading="lazy"></figure>
+      <figure class="cs-fig"><img src="assets/swagat/components.webp" alt="Reusable components for room sharing options and payment selection" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="ui" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">High-fidelity UI</h2>
+      <div class="cs-text">
+        <h3>iOS</h3>
+        <p>On iOS I followed Apple's Human Interface Guidelines. Onboarding explains the three promises (verified stays, flexible duration, transparent pricing) in three screens, then gets out of the way.</p>
+      </div>
+    </div>
+    <figure class="cs-fig wide"><img src="assets/swagat/ios-onboarding.webp" alt="Three iOS onboarding screens: easy booking, find your perfect stay, secure verified stays" loading="lazy"></figure>
+    <figure class="cs-fig wide bare"><img src="assets/swagat/ios-home.webp" alt="iOS home screen with search, city shortcuts and stay cards" loading="lazy"></figure>
+    <div class="wrap cs-grid">
+      <span></span>
+      <div class="cs-text">
+        <p>The booking flow keeps the price breakdown visible from guest details through payment to confirmation, so the total never changes unexpectedly.</p>
+      </div>
+    </div>
+    <figure class="cs-fig text"><img src="assets/swagat/ios-booking.webp" alt="iOS booking flow: guest details with price breakdown, payment method selection and booking confirmed" loading="lazy"></figure>
+    <figure class="cs-fig wide bare"><img src="assets/swagat/ios-saved.webp" alt="iOS wishlist screen for saved stays" loading="lazy"></figure>
+    <div class="wrap cs-grid">
+      <span></span>
+      <div class="cs-text">
+        <h3>Android &amp; web</h3>
+        <p>I adapted the same foundation for Android. On the web the home page is a discovery tool: search, popular cities, featured stays and a short explanation of how booking works.</p>
+      </div>
+    </div>
+    <figure class="cs-fig text"><img src="assets/swagat/android-flow.webp" alt="Android app flow: stay discovery, stay details, guest details and payment" loading="lazy"></figure>
+    <figure class="cs-fig wide"><img src="assets/swagat/web-home.webp" alt="Annotated Swagat Stay web home page with hero search, popular cities, featured stays and footer" loading="lazy"></figure>
+  </section>
+
+  <section id="learnings" class="cs-sec">
+    <div class="wrap cs-grid">
+      <h2 class="cs-h">Learnings</h2>
+      <div class="cs-text">
+        <ul class="ticks">
+          <li>Research insights only became useful once I turned them into clear IA and user flows.</li>
+          <li>Designing for iOS, Android and web taught me where consistency matters and where each platform should follow its own conventions.</li>
+          <li>Trust is built from many small things: real photos, the full price and clear confirmation states.</li>
+          <li>I base UX decisions on what users need, not on visual trends.</li>
+        </ul>
+        <h3>What I would do next</h3>
+        <p>This is a concept and wasn't tested with users after the UI stage. Next I'd run usability tests on the booking flow with five or six people relocating to a new city, and measure how quickly they can find and confirm a stay.</p>
+        <a class="btn outline cs-behance" href="https://www.behance.net/gallery/241273775/Swagat-Stay" target="_blank" rel="noopener">Full boards on Behance <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="cs-next wrap" aria-label="More work">
+    <a href="index.html#work" class="cs-nx-back">← All work</a>
+    <a href="local-service-finder.html" class="cs-nx">
+      <small>Next project</small>
+      <b>Local Service Finder</b>
+      <span>Verified local help, with the price shown up front. →</span>
+    </a>
+  </nav>
+
+</article>
+</main>
+
+<footer class="foot cs-foot">
+  <div class="wrap foot-base"><span>© 2026 Reddy Pavan M. All rights reserved.</span><a href="#" class="to-top">Back to top <span>↑</span></a></div>
+</footer>
+
+<script>
+{
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
+  const sync = () => { const d = document.documentElement.dataset.scheme === 'dark'; toggles.forEach(t => t.setAttribute('aria-checked', d)); };
+  sync();
+  toggles.forEach(t => t.addEventListener('click', () => {
+    const n = document.documentElement.dataset.scheme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.scheme = n; sync();
+    try { localStorage.setItem('theme', n); } catch (e) {}
+  }));
+  /* highlight the section in view */
+  const links = [...document.querySelectorAll('.cs-toc a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('.cs-sec').forEach(s => io.observe(s));
+}
+</script>
+</body>
+</html>

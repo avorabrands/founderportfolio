@@ -1,0 +1,98 @@
+/* Case study pages: long-form reading layout that shares the home page's tokens */
+.cs .wrap{max-width:1160px}
+.cs-hero{padding:128px 0 40px}
+.cs-back{display:inline-block;font-size:14px;color:var(--mute);margin-bottom:28px}
+.cs-back:hover{color:var(--ink)}
+.cs-title{font-size:clamp(48px,8vw,104px);line-height:.95;letter-spacing:-.04em;font-weight:500}
+.cs-tag{font-size:clamp(20px,2.2vw,28px);line-height:1.3;color:var(--ink-2);max-width:760px;margin-top:18px;letter-spacing:-.01em}
+.cs-tag .serif{font-size:1.08em}
+.cs-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
+.cs-facts dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.cs-facts dd{margin:0;font-size:15px;line-height:1.45}
+.cs-cover{margin-top:44px}
+.cs-cover img{width:100%;border-radius:24px;display:block}
+
+.cs-toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);margin-top:24px}
+.cs-toc .scroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+.cs-toc a{flex:none;font-size:14px;padding:8px 14px;border-radius:999px;color:var(--mute);white-space:nowrap;transition:background .3s,color .3s}
+.cs-toc a:hover{color:var(--ink)}
+.cs-toc a.on{background:var(--solid);color:var(--on-solid)}
+@media (min-width:900px){.cs-toc{top:88px;background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;pointer-events:none}.cs-toc .scroll{pointer-events:auto;width:max-content;margin:0 auto;padding:5px;background:var(--glass);border:1px solid var(--glass-line);border-radius:999px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}}
+html{scroll-padding-top:150px}
+
+.cs-sec{padding:72px 0 24px;border-top:1px solid var(--line)}
+.cs-sec:first-child{border-top:0}
+.cs-grid{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:48px;margin-bottom:32px}
+.cs-h{font-size:clamp(28px,3vw,40px);font-weight:500;letter-spacing:-.025em;line-height:1.1}
+.cs-text{max-width:720px}
+.cs-text p{font-size:17px;line-height:1.65;color:var(--ink-2);margin-bottom:16px}
+.cs-text h3{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:28px 0 12px}
+.cs-text h3:first-child{margin-top:0}
+.ticks{list-style:none;display:grid;gap:10px;padding:0}
+.ticks li{position:relative;padding-left:28px;font-size:17px;line-height:1.55;color:var(--ink-2)}
+.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.qs{padding-left:22px;display:grid;gap:10px;margin-bottom:8px}
+.qs li{font-size:16.5px;line-height:1.55;color:var(--ink-2);padding-left:4px}
+.qs li::marker{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards>div{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.cards b{display:block;font-size:16px;font-weight:600;margin-bottom:6px;letter-spacing:-.01em}
+.cards p{font-size:14.5px;line-height:1.5;margin:0;color:var(--mute)}
+.goal{margin:22px 0 0;padding:24px 26px;border-radius:20px;background:var(--solid);color:var(--on-solid);font-size:clamp(18px,1.8vw,22px);line-height:1.4;letter-spacing:-.01em}
+.goal small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-bottom:10px}
+
+.cs-fig{margin:0 auto 32px;padding:0 32px}
+.cs-fig img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line);background:#fff}
+.cs-fig.wide{max-width:1160px}
+.cs-fig.text{max-width:760px}
+.cs-fig.bare img{border:0;background:transparent}
+.cs-fig.raised img{box-shadow:0 30px 60px -36px var(--shadow)}
+.cs-fig figcaption{font-size:13.5px;color:var(--mute);margin-top:10px}
+.cs-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.cs-pair .cs-fig{padding:0;margin:0}
+.cs-behance{margin-top:18px}
+
+.cs-next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:end;padding-top:56px;padding-bottom:96px;border-top:1px solid var(--line);margin-top:48px}
+.cs-nx-back{font-size:15px;color:var(--mute)}
+.cs-nx{justify-self:end;text-align:right;display:grid;gap:4px}
+.cs-nx small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.cs-nx b{font-size:clamp(28px,4vw,48px);font-weight:500;letter-spacing:-.03em;line-height:1.05}
+.cs-nx span{color:var(--mute);font-size:15px}
+.cs-nx:hover b{color:var(--accent)}
+.cs-foot{padding:0 0 32px}
+
+@media (max-width:900px){
+  .cs-toc{top:66px}
+  .cs-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .cs-grid>span:empty{display:none}
+  .cs-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .cs-hero{padding-top:96px}
+  .cs .wrap,.cs-fig{padding-left:20px;padding-right:20px}
+  .cs-facts{grid-template-columns:minmax(0,1fr);gap:16px}
+  .cards,.cards.three,.cs-pair{grid-template-columns:minmax(0,1fr)}
+  .cs-sec{padding-top:52px}
+  .cs-fig img{border-radius:14px}
+  .cs-text p,.ticks li{font-size:16px}
+  .cs-next{grid-template-columns:minmax(0,1fr)}
+  .cs-nx{justify-self:start;text-align:left}
+  html{scroll-padding-top:70px}
+}
+.cs-pair.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.issues{display:grid;gap:14px}
+.issue{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.is-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.is-top b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.sev{flex:none;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#fff3cd;color:#7a5200}
+.sev.major{background:#ffe1dc;color:#9a2615}
+.issue p{font-size:15px!important;margin-bottom:10px!important}
+.issue p:last-child{margin-bottom:0!important}
+.issue small{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+@media (max-width:600px){.cs-pair.three{grid-template-columns:minmax(0,1fr)}}
+/* follow-on blocks inside a section start at the left edge, not in the text column */
+.cs-grid:has(>span:empty){grid-template-columns:minmax(0,1fr)}
+.cs-grid>span:empty{display:none}
+.cs-text:has(.cards.three){max-width:none}
