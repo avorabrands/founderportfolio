@@ -366,6 +366,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
 
 .reveal{opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
 .reveal.in{opacity:1;transform:none;filter:none}
+/* hero copy: CSS-driven, visible from first paint (helps LCP) */
+.hero .reveal:not(.portrait){opacity:1;transform:none;filter:none;transition:none;animation:heroIn .9s var(--ease) both}
+@keyframes heroIn{from{opacity:.01;transform:translateY(22px)}to{opacity:1;transform:none}}
 
 /* ===== Tablet ===== */
 @media (max-width:1080px){
@@ -509,7 +512,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;op
   .filters button{font-size:14px;padding:9px 18px}
 }
 /* case study link in a work row */
-.ri-link{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:600;color:var(--ink);border-bottom:1px solid currentColor;padding-bottom:1px;position:relative;z-index:2}
+.ri-link{display:inline-flex;align-items:center;gap:6px;margin-top:10px;min-height:24px;font-size:13px;font-weight:600;color:var(--ink);border-bottom:1px solid currentColor;padding-bottom:1px;position:relative;z-index:2}
 .ri-link:hover{color:var(--accent)}
 
 /* contact: single column */

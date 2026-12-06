@@ -23,7 +23,7 @@
       solutions: ['Verified listings with real photos and reviews', 'The full monthly price shown before a listing opens', 'Quick filters and a four-tab structure', 'A price breakdown that stays visible through booking', 'Onboarding built on three promises: verified stays, flexible duration, transparent pricing'],
       extra: 'Research showed that hidden fees break trust, real photos and reviews matter, searching takes weeks, and users are phone-first.',
       imgs: ['assets/swagat.webp', 'assets/swagat-2.webp'],
-      link: 'swagat-stay.html', linkText: 'Read case study', page: 'swagat-stay.html'
+      link: 'swagat-stay', linkText: 'Read case study', page: 'swagat-stay'
     },
     {
       id: 'vtiara', f: ['web'], kind: 'Website · VTIARA', year: '2026', title: 'VTIARA Hair & Skin Clinic',
@@ -33,7 +33,7 @@
       meta: 'Designed in my full-time role at VTIARA',
       problems: ['A long treatment list written in medical terms', 'Patients want to know who will treat them', 'The clinic needs booked consultations'],
       solutions: ['Treatments grouped by hair or skin concern', 'Specialists shown up front', 'Branch pages for Indiranagar and New BEL Road, with maps', 'Booking, call and WhatsApp always one tap away'],
-      link: 'https://vtiaraclinic.com', linkText: 'Live website', page: 'vtiara-website.html',
+      link: 'https://vtiaraclinic.com', linkText: 'Live website', page: 'vtiara-website',
       imgs: ['assets/work/vtiara-site.webp', 'assets/vtiara.webp']
     },
     {
@@ -45,7 +45,7 @@
       problems: ['Local help is hard to find', 'No way to tell who is verified', 'Unclear prices', 'Late or missed visits'],
       solutions: ['Discovery built around the service you need', 'Verified professionals', 'Clear prices before booking', 'A brand system: lightning-bolt mark, cards, uniforms and toolboxes'],
       imgs: ['assets/lsf.webp', 'assets/lsf-brand.webp'],
-      link: 'local-service-finder.html', linkText: 'Read case study', page: 'local-service-finder.html'
+      link: 'local-service-finder', linkText: 'Read case study', page: 'local-service-finder'
     },
     {
       id: 'irctc', f: ['product'], kind: 'UX audit · Self-initiated', year: '2025', title: 'IRCTC heuristic evaluation',
@@ -54,7 +54,7 @@
       tagline: "A solo usability audit of one of India's most-used booking websites.",
       meta: "Nielsen's 10 heuristics, each with a severity rating and a recommendation",
       imgs: ['assets/work/irctc.webp'],
-      link: 'irctc-audit.html', linkText: 'Read case study', page: 'irctc-audit.html'
+      link: 'irctc-audit', linkText: 'Read case study', page: 'irctc-audit'
     },
     {
       id: 'brightchamps', f: ['intern', 'product'], kind: 'EdTech · Internship', year: '2026', title: 'BrightCHAMPS maths modules',
@@ -129,7 +129,7 @@
 
   const list = $('#workList');
   list.innerHTML = projects.map((p, i) => `
-    <article class="ri" data-id="${p.id}" data-f="${p.f.join(' ')}" tabindex="0" role="button" aria-label="Open ${p.title}">
+    <article class="ri" data-id="${p.id}" data-f="${p.f.join(' ')}" tabindex="0" role="button">
       <span class="ri-num">${String(i + 1).padStart(2, '0')}</span>
       ${p.type ? `<div class="ri-thumb type" aria-hidden="true">${p.type === true ? '10' : p.type}</div>` : `<div class="ri-thumb"><img src="${p.img}" alt="" loading="lazy"></div>`}
       <div class="ri-main"><span class="ri-kind">${p.kind}</span><h3>${p.title}${p.award ? ` <span class="award">🏆 ${p.award}</span>` : ''}</h3><p>${p.line}</p>${p.link ? `<a class="ri-link" href="${p.link}"${p.link.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${p.linkText} <span>↗</span></a>` : ''}</div>
@@ -141,7 +141,7 @@
 
   /* filters, with renumbering of visible rows */
   $$('.filters button').forEach(b => b.addEventListener('click', () => {
-    $$('.filters button').forEach(x => x.classList.toggle('on', x === b));
+    $$('.filters button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
     const f = b.dataset.f; let n = 0;
     rows.forEach(r => {
       const show = f === 'all' || r.dataset.f.split(' ').includes(f);
@@ -248,7 +248,7 @@
 
   /* reveal on view */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
-  $$('.hero .reveal').forEach((el, i) => { el.style.transitionDelay = i * 110 + 'ms'; requestAnimationFrame(() => el.classList.add('in')); });
+  $$('.hero .reveal').forEach((el, i) => { if (el.classList.contains('portrait')) { el.style.transitionDelay = i * 110 + 'ms'; requestAnimationFrame(() => el.classList.add('in')); } else { el.style.animationDelay = i * 90 + 'ms'; el.classList.add('in'); } });
   $$('.reveal:not(.hero .reveal)').forEach(el => io.observe(el));
   $$('.section .h2, .section .label, .miles-head > *, .rows li, .proof .glass-card, .svc span').forEach((el, i) => {
     if (el.classList.contains('reveal')) return;
